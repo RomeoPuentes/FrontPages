@@ -1,0 +1,56 @@
+ 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Inicio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+  <a href="index.html" class="nav-logo">MiSitio</a>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About Us</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login">
+        <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Secciones principales -->
+  <main>
+    <section id="home">
+      <h1>Bienvenido a Mi Linda Ovejita.com </h1>
+      <p>La frase "mi linda ovejita" es una frase de cariño que aparece en la película Una esposa de mentira (Just Go with It), pronunciada por el personaje de Katherine (Jennifer Aniston) para referirse a su excompañera de escuela, Devlin Adams. </p>
+    </section>
+    
+  </main>
+
+  <!-- Modal de Login COMPLETAR -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Usuario" required>
+        <input type="password" id="password" placeholder="Constraseña" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <h2>Romeo Issac Puentes Delfin</h2>
+    <p> Octubre 21 del 2025 </p>
+  </footer>
+
+  <script src="app.js"></script>
+  
+</body>
+</html>

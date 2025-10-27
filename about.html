@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - MiSitio</title>
+  <link rel="stylesheet" href=" estilos.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">MiSitio</a>
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link active">About Us</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login">
+        <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+  <main>
+    <section id="about">
+      <h1>¿Quieres mas?</h1>
+      <p>En la película Una esposa de mentira (Just Go with It, 2011), “ser un Devlin” hace referencia a la excompañera de escuela de Katherine (interpretada por Jennifer Aniston), llamada Devlin Adams.</p>
+      <p>En la película, esta frase está relacionada con un momento cómico y romántico, pero fuera del contexto de la película, puede tener diferentes significados dependiendo de a quién se dirija.</p>
+    </section>
+  </main>
+
+  <!-- Modal de Login COMPLETAR -->
+   <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Usuario" required>
+        <input type="password" id="password" placeholder="Constraseña" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <h2>Romeo Issac Puentes Delfin</h2>
+    <p> Octubre 21 del 2025 </p>
+  </footer>
+  
+  <script src="app.js"></script>
+</body>
+</html>
